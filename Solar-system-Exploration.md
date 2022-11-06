@@ -5,13 +5,13 @@ The user can move around this space from the perspective of the spaceship.
 
 Add interactions with collision effect and blackholes 
 
-##2. Key features
+## 2. Key features
 1) User can actively explore outer space by flying spaceship
 2) Controlling spaceship's perspective, planet's rotation and revolution speed
 3) Movable objects and events such as blackhole that resets current progress
 4) Could be used as educational purpose of learning solar system
 
-##3. Implementation details
+## 3. Implementation details
 **1) Spaceship**
 * spaceship object load
 * spaceship movement arrow keys
@@ -31,7 +31,7 @@ https://user-images.githubusercontent.com/50551231/200167316-eceff0b2-0c26-453c-
 
 
 **4) Object interaction**
-> blackhole
+> Blackhole
 * Create a class that control the movement of blackhole
 * Move the position of the object in the spot closest to the spaceship
 * Control collision event by calculating distance between objects
@@ -42,5 +42,13 @@ https://user-images.githubusercontent.com/50551231/200167316-eceff0b2-0c26-453c-
 * Random location & scale in each object
 
 <img width="426" alt="image" src="https://user-images.githubusercontent.com/50551231/200167270-d5c60ffa-6158-451c-af17-dc0637fd32ff.png">
+
+## 4. Use tips
+* W, A, S, D : User's up, down, left, right move
+* Q, E : Adjust the y position of the spaceship
+* Shift, Ctrl : Up or down the speed of the spaceship
+* With perspective button, switch first person/third person/overall perspective
+
+https://user-images.githubusercontent.com/50551231/200172653-d974e7f1-f5db-4fc7-b13d-5b52c4f92007.mp4
 
 
